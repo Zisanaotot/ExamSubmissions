@@ -1,0 +1,11 @@
+com/mycompany/SubmissionManagement/endpoint/SubmissionResource.class
+com/mycompany/SubmissionManagement/endpoint/ApplicationConfig.class
+com/mycompany/SubmissionManagement/Persistence/AdminServlet.class
+com/mycompany/SubmissionManagement/Helper/Content.class
+com/mycompany/SubmissionManagement/Business/DownloadServlet.class
+com/mycompany/SubmissionManagement/Helper/SubmissionsXML.class
+com/mycompany/SubmissionManagement/Persistence/Admin_CRUD.class
+com/mycompany/SubmissionManagement/Helper/FileData.class
+com/mycompany/SubmissionManagement/Persistence/SubmissionActionServlet.class
+com/mycompany/SubmissionManagement/Business/View.class
+com/mycompany/SubmissionManagement/Persistence/main.class

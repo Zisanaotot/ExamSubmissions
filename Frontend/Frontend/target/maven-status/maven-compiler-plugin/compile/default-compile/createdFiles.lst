@@ -1,0 +1,7 @@
+com/mycompany/Business/Business.class
+com/mycompany/Frontend/FrontEnd.class
+com/mycompany/Helper/SubmissionsXML.class
+com/mycompany/Helper/FileData.class
+com/mycompany/Helper/Content.class
+com/mycompany/Business/XMLParser.class
+com/mycompany/Frontend/Authenticate.class

@@ -1,0 +1,9 @@
+com/mycompany/Search/Helper/SubmissionsXML.class
+com/mycompany/Search/Helper/FileData.class
+com/mycompany/Search/Persistence/Admin_CRUD.class
+com/mycompany/Search/endpoint/ApplicationConfig.class
+com/mycompany/Search/Persistence/main.class
+com/mycompany/Search/endpoint/SearchResource.class
+com/mycompany/Search/Helper/Content.class
+com/mycompany/Search/Business/Search.class
+.netbeans_automatic_build

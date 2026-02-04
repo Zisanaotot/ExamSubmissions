@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Start Page</title>
+        <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    </head>
+    <body>
+        <h1>Enter Course Name</h1>
+        
+        <form id="courseForm" action="" method="get">
+            <label for="courseName">Course Name:</label>
+            <input type="text" id="courseName" name="courseName" required>
+            <button type="submit">Search</button>
+        </form>
+        
+        <script>
+            // Update form action dynamically based on the input field value
+            document.getElementById("courseForm").addEventListener("submit", function(event) {
+                event.preventDefault(); // Prevent default form submission
+                
+                var courseName = document.getElementById("courseName").value.trim();
+                if (courseName) {
+                    // Set the form action dynamically based on the input text
+                    this.action = "webresources/search/" + courseName;
+                    this.submit(); // Submit the form after updating the action
+                } else {
+                    alert("Please enter a course name.");
+                }
+            });
+        </script>
+    </body>
+</html>
